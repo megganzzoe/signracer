@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Car Race - Top Down Racing</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Russo+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="page1.css">
+</head>
+<body>
+    <!-- Start Screen -->
+    <div id="start-screen" class="screen active">
+        <div class="neon-container">
+            <h1 class="game-title">SIGN RACER</h1>
+            <p class="game-subtitle">Game Of Reflexes</p>
+            <button class="neon-btn" id="start-btn">START RACE</button>
+        </div>
+    </div>
+
+    <!-- Game Screen -->
+    <div id="game-screen" class="screen">
+        <div class="game-ui">
+            <div class="timer" id="timer">02:00</div>
+            <div class="speed-display">SPEED: <span id="speed-value">0</span> MPH</div>
+            <div class="lap-counter">LAP: <span id="lap-value">1</span>/3</div>
+        </div>
+        
+        <div class="road-container">
+            <div class="road" id="road">
+                <!-- Road Elements -->
+                <div class="road-background"></div>
+                <div class="lane-markers"></div>
+                
+                <!-- Intersections -->
+                <div class="intersection" id="intersection-1"></div>
+                <div class="intersection" id="intersection-2"></div>
+                <div class="intersection" id="intersection-3"></div>
+                
+                <!-- Cars -->
+                <div class="car player-car" id="player-car">
+                    <div class="car-body"></div>
+                    <div class="car-glow"></div>
+                </div>
+                <div class="car opponent-car" id="opponent-car-1">
+                    <div class="car-body"></div>
+                    <div class="car-glow"></div>
+                </div>
+                <div class="car opponent-car" id="opponent-car-2">
+                    <div class="car-body"></div>
+                    <div class="car-glow"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Finish Screen -->
+    <div id="finish-screen" class="screen">
+        <div class="finish-container">
+            <div class="finish-line"></div>
+            <h2 class="result-title" id="result-title">RACE COMPLETE!</h2>
+            <p class="result-message" id="result-message">You finished the race!</p>
+            <button class="neon-btn" id="restart-btn">RACE AGAIN</button>
+        </div>
+    </div>
+
+    <!-- Controls -->
+    <div class="controls">
+        <button class="control-btn" id="start-control">START</button>
+        <button class="control-btn" id="fast-btn">FAST</button>
+        <button class="control-btn" id="left-btn">LEFT</button>
+        <button class="control-btn" id="right-btn">RIGHT</button>
+        <button class="control-btn" id="stop-btn">STOP</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
